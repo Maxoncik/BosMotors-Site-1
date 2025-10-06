@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Produse - BOS MOTORS</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner container">
+    <a href="index.html" class="logo logo-wrap" aria-label="Acasă">
+      <img src="assets/img/logo.png" alt="BOS MOTORS logo" width="120" height="40" style="border-radius:8px;background:#000">
+      <span class="logo-text">BOS MOTORS</span>
+    </a>
+    <nav class="links">
+      <a href="index.html" data-i18n="nav.home">Acasă</a>
+      <a href="products.html" data-i18n="nav.products">Produse</a>
+      <a href="about.html" data-i18n="nav.about">Despre</a>
+      <a href="contact.html" class="btn" data-i18n="nav.contact">Contact</a>
+      <select id="lang" class="lang-select" aria-label="Language">
+        <option value="ro">RO</option>
+        <option value="ru">RU</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="card">
+  <h1 data-i18n="products.title">Produse</h1>
+  <div class="controls">
+    <input id="search" class="input" placeholder="Caută..." data-i18n-placeholder="products.search">
+    <select id="category" class="input">
+      <option value="" data-i18n="products.all">Toate categoriile</option>
+      <option value="motocicleta" data-i18n="products.catMoto">Motociclete</option>
+      <option value="atv" data-i18n="products.catATV">ATV-uri</option>
+      <option value="tricicleta" data-i18n="products.catTri">Triciclete</option>
+      <option value="utilaj" data-i18n="products.catUtil">Utilaje</option>
+    </select>
+  </div>
+  <div id="productGrid" class="grid grid-3"></div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="grid grid-3">
+      <div>
+        <strong data-i18n="footer.company">Compania</strong><br/>
+        <span data-i18n="footer.tag">Soluții pentru mobilitate și utilaje.</span>
+      </div>
+      <div>
+        <strong data-i18n="footer.contact">Contact</strong><br/>
+        <span id="footer-phone">+373 60 000 000</span><br/>
+        <span id="footer-email">info@exemplu.md</span><br/>
+        <span id="footer-address">Chișinău, MD</span>
+      </div>
+      <div>
+        <strong data-i18n="footer.hoursTitle">Program</strong><br/>
+        <span id="footer-hours">Lun–Vin 9:00–18:00</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acasă - BOS MOTORS</title>
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner container">
+    <a href="index.html" class="logo logo-wrap" aria-label="Acasă">
+      <img src="assets/img/logo.png" alt="BOS MOTORS logo" width="120" height="40" style="border-radius:8px;background:#000">
+      <span class="logo-text">BOS MOTORS</span>
+    </a>
+    <nav class="links">
+      <a href="index.html" data-i18n="nav.home">Acasă</a>
+      <a href="products.html" data-i18n="nav.products">Produse</a>
+      <a href="about.html" data-i18n="nav.about">Despre</a>
+      <a href="contact.html" class="btn" data-i18n="nav.contact">Contact</a>
+      <select id="lang" class="lang-select" aria-label="Language">
+        <option value="ro">RO</option>
+        <option value="ru">RU</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main class="container">
+
+<section class="hero">
+  <div class="card">
+    <span class="badge" data-i18n="hero.badge">NOU</span>
+    <h1 style="margin:8px 0" data-i18n="hero.title">Vehicule, ATV-uri și echipamente pentru orice teren</h1>
+    <p data-i18n="hero.text">Alege modele testate, cu garanție și suport tehnic. Livrăm în toată țara.</p>
+    <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" href="products.html" data-i18n="hero.cta1">Vezi produse</a>
+      <a class="btn" href="contact.html" data-i18n="hero.cta2">Cere ofertă</a>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <strong data-i18n="home.card1Title">Consultanță gratuită</strong>
+      <p data-i18n="home.card1Text">Te ajutăm să alegi modelul potrivit bugetului și nevoilor tale.</p>
+    </div>
+    <div class="card">
+      <strong data-i18n="home.card2Title">Service & piese</strong>
+      <p data-i18n="home.card2Text">Întreținere, piese originale și accesorii compatibile.</p>
+    </div>
+    <div class="card">
+      <strong data-i18n="home.card3Title">Finanțare</strong>
+      <p data-i18n="home.card3Text">Parteneri de încredere pentru rate avantajoase.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2 data-i18n="home.featured">Produse populare</h2>
+  <div id="featured" class="grid grid-3"></div>
+  <div style="margin-top:12px">
+    <a class="btn" href="products.html" data-i18n="home.seeAll">Vezi toate produsele</a>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="grid grid-3">
+      <div>
+        <strong data-i18n="footer.company">Compania</strong><br/>
+        <span data-i18n="footer.tag">Soluții pentru mobilitate și utilaje.</span>
+      </div>
+      <div>
+        <strong data-i18n="footer.contact">Contact</strong><br/>
+        <span id="footer-phone">+373 60 000 000</span><br/>
+        <span id="footer-email">info@exemplu.md</span><br/>
+        <span id="footer-address">Chișinău, MD</span>
+      </div>
+      <div>
+        <strong data-i18n="footer.hoursTitle">Program</strong><br/>
+        <span id="footer-hours">Lun–Vin 9:00–18:00</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
